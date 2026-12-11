@@ -6,6 +6,6 @@ dependencies = [
     "litellm>=1.114.0.dev2",
     "mem0ai>=2.2.1",
     "ollama>=0.6.5",
-    "openai>=3.65.0",
+    "openai>=3.66.0",
     "streamlit>=1.68.0",
 ]
